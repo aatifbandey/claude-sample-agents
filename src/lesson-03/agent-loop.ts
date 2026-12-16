@@ -30,6 +30,10 @@ const weather: Record<string , unknown>= {
     "delhi": {
         temp_c: 22,
         conditions: "cloudy"
+    },
+    "pune": {
+        temp_c: 40,
+        conditions: "sunny"
     }
 };
 
@@ -45,7 +49,7 @@ function runTool(name:string, input: Record<string , unknown>){
 const messages:Anthropic.MessageParam[] = [
     {
         role: "user",
-        content: "What should I wear in Poonch town?"        
+        content: "What should I wear in pune?"        
     }
 ];
 
